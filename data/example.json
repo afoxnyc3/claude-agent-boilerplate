@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "name": "Example Dataset",
+    "version": "1.0.0",
+    "created": "2024-01-01",
+    "description": "Sample data for agent processing"
+  },
+  "data": [
+    {
+      "id": 1,
+      "category": "A",
+      "value": 100,
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "category": "B",
+      "value": 250,
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "category": "A",
+      "value": 175,
+      "status": "inactive"
+    },
+    {
+      "id": 4,
+      "category": "C",
+      "value": 300,
+      "status": "active"
+    }
+  ],
+  "summary": {
+    "total_items": 4,
+    "active_count": 3,
+    "total_value": 825
+  }
+}
